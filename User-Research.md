@@ -2,8 +2,9 @@
 
 > **"1. Start with people's needs"** - [Code for America 21st Century Government Practices](https://www.codeforamerica.org/practices/)
 
-#### Analytics
+### Analytics
 *from early January 2015*
+
 Over 3/4 of site visitors are new. 
 
 ##### Acquisitions: How do people end up on our website? 
@@ -12,7 +13,7 @@ A working hypothesis is that most people find us through Meetup, and don’t act
 - a small percentage of our site traffic comes from Meetup
 - a small percentage comes from Google/organic search
 
-#### New member stories
+### New member stories
  >**"I'm here for the opportunity to code and to collaborate"** 
 
  >**"I'm interested in learning how to code"**
