@@ -5,9 +5,9 @@
 ### Analytics
 *from early January 2015*
 
-Over 3/4 of site visitors are new. 
-
 ##### Acquisitions: How do people end up on our website? 
+Over 3/4 of site visitors are new.
+
 A working hypothesis is that most people find us through Meetup, and don’t actually visit our website. 
 - most traffic is direct traffic
 - a small percentage of our site traffic comes from Meetup
@@ -25,6 +25,7 @@ A working hypothesis is that most people find us through Meetup, and don’t act
 ##### What was your journey to Code for Denver?
 
 > "I've had the volunteer bug for some time, and I thought I would check it out"
+
 > “I’ve been learning on Code Academy, and I was checking out coding groups on Meetup”
 
 ##### What are some potential obstacles to getting involved? 
@@ -34,6 +35,7 @@ A working hypothesis is that most people find us through Meetup, and don’t act
  - do I have to drive downtown
  - RSVPed yes several times before showing up
  - "I engage in cycles" -- "last year I kind of slacked off a little bit"
+
 > **"I didn't know a new person could join in the middle of a project"**
 
 ##### What do prospective volunteers want to know?
@@ -45,9 +47,13 @@ Here are some questions people had:
 
 And some observations
 > “Code for America is a good reference. We’re not just our own little group here. We’re part of a larger organization”  
+
 > “I’m interested in real world insights from the tech community.”
+
 > “I get a mixed message” 
+
 > “Here are all these tools --most of which I haven’t used before” 
+
 > “I was coding with my friend in a vacuum. I had no idea where my skills were at”
 
 ##### What do you think Code for Denver does? What’s it about?
