@@ -20,7 +20,7 @@ A working hypothesis is that most people find us through Meetup, and don’t act
 
  >**"I wanted to see if there was room to help out"**
 
- >**"I didn't know a new person could join in the middle of a project"**
+
 
 ##### What was your journey to Code for Denver?
 
@@ -34,20 +34,21 @@ A working hypothesis is that most people find us through Meetup, and don’t act
  - do I have to drive downtown
  - RSVPed yes several times before showing up
  - "I engage in cycles" -- "last year I kind of slacked off a little bit"
+> **"I didn't know a new person could join in the middle of a project"**
 
 ##### What do prospective volunteers want to know?
 Here are some questions people had: 
-- What languages are used?
-- Is it really welcoming for all skill levels? 
- > “I get a mixed message” 
- > “Here are all these tools --most of which I haven’t used before” 
-- What skill level do I need to have to still be useful?  
- > “I was coding with my friend in a vacuum. I had no idea where my skills were at”
-- How many projects are going on right now? 
+> - What languages are used?
+> - Is it really welcoming for all skill levels? 
+> - What skill level do I need to have to still be useful?  
+> - How many projects are going on right now? 
 
 And some observations
-- “Code for America is a good reference. We’re not just our own little group here. We’re part of a larger organization”  
-- “I’m interested in real world insights from the tech community.”
+> “Code for America is a good reference. We’re not just our own little group here. We’re part of a larger organization”  
+> “I’m interested in real world insights from the tech community.”
+> “I get a mixed message” 
+> “Here are all these tools --most of which I haven’t used before” 
+> “I was coding with my friend in a vacuum. I had no idea where my skills were at”
 
 ##### What do you think Code for Denver does? What’s it about?
 > “It’s a community. It’s a place people come to get involved in a community of coders ...benefiting the community of Denver”
