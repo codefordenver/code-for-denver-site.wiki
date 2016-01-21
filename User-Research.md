@@ -1,5 +1,3 @@
-## Starting with user research  
-
 > **"1. Start with people's needs"** - [Code for America 21st Century Government Practices](https://www.codeforamerica.org/practices/)
 
 ### Analytics
