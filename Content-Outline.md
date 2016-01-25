@@ -2,7 +2,7 @@
 Reflects current understanding of what's included under the top-level navigation headings
 
 ## Who We Are
-** Get Connected **
+_**Get Connected**_
 
 "We Are"
 
