@@ -12,7 +12,7 @@ Social media
 Sponsors & maybe past partners
 
 ## What We Do
-** Get Curious **
+_**Get Curious**_
 
 FAQ
 
@@ -54,7 +54,7 @@ maybe video about our process
 
 
 ## Want to Help?
-** Get Ready **
+_**Get Ready**_
 https://github.com/codefordenver/org/blob/master/CONTRIBUTING.md
 
 
@@ -64,3 +64,4 @@ all the partner stuff
 ## Blog
 
 ## Support us
+donate 
