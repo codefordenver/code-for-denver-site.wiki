@@ -2,7 +2,7 @@
 
 Reflects current understanding of what's included under the top-level navigation headings
 
-![navigation diagram](https://drive.google.com/drive/folders/0B4ZZfxczQ-1hNnJKeVgtQUk5WGs)
+[navigation diagram](https://drive.google.com/drive/folders/0B4ZZfxczQ-1hNnJKeVgtQUk5WGs)
 
 ## Who We Are
 _**Get Connected**_
