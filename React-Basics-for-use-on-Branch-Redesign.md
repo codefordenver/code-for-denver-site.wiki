@@ -9,6 +9,8 @@ Poke around on it this week. If you have questions, let Willy know. Build some c
 Stylesheet - simplest for our purposes is to do a central Stylesheet
 
 separate stuff into components
+
+
 ### To do static content:
 
 ##### add a new page
@@ -58,6 +60,7 @@ do relative paths
 `export default Test`
 
 allows you to import it directly
+
 
 "Destructuring" - [MDN's docs on this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
 
