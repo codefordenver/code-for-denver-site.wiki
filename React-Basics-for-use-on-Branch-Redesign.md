@@ -1,6 +1,3 @@
-## React Basics
-for codefordenver branch redesign
-
 ### Resources
 
 [Thinking in React](https:  //facebook.github.io/react/docs/thinking-in-react.html)
@@ -16,11 +13,10 @@ separate stuff into components
 
 ##### add a new page
 
-```
-ReactDOM.render((
-  ...
-    ...
-      <Route path="test" component={Test}/>```
+`ReactDOM.render((`
+  `...`
+    `...`
+      `<Route path="test" component={Test}/>`
 
 
 ##### defining what "test" component is
@@ -29,15 +25,14 @@ ReactDOM.render((
 
   return your component
 
-  ```
-render: function() {
-    return (
-      <div>
-        <h1>hi</h1>
-      </div>
-      );
-    }
-    ```
+`render: function() {`
+    `return (`
+      `<div>`
+        `<h1>hi</h1>`
+      `</div>`
+      `);`
+    `}`
+
 //think I'm missing something here...
 
 behind the scenes running Webpack and Babel
