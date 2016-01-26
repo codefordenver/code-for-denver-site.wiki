@@ -21,7 +21,7 @@ Team - list the organizers?
 
 Learning Resources
 
-Button: "Tell Us About Your Skills and Interests" - link to Skills Form
+
 
 #### Address Questions (not literally, just making sure they're covered)
 *(and barriers to taking the next step -- come to meeting)*
@@ -58,6 +58,7 @@ maybe video about our process
 _**Get Ready**_
 https://github.com/codefordenver/org/blob/master/CONTRIBUTING.md
 
+Button: "Tell Us About Your Skills and Interests" - link to Skills Form
 
 ## Pitch a Project
 all the partner stuff
