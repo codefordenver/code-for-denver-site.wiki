@@ -5,17 +5,15 @@ Reflects current understanding of what's included under the top-level navigation
 ## Who We Are
 _**Get Connected**_
 
-"We Are"
-
-Next Meetup
-
-Social media
-Sponsors & maybe past partners
+- Mission Statement: "We Are"
+- Meetup Widget
+- Social media links
+- Sponsors & maybe past partners
+- Teasers for other content
 
 ## What We Do
 _**Get Curious**_
-
-FAQ
+- FAQ (but not called FAQ) 
 
 Team - list the organizers?
 
