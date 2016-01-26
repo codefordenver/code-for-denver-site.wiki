@@ -15,10 +15,10 @@ separate stuff into components
 
 ##### add a new page
 
-`ReactDOM.render((`
-  `...`
-    `...`
-      `<Route path="test" component={Test}/>`
+    ReactDOM.render((
+      ...
+        ...
+          <Route path="test" component={Test}/>
 
 
 ##### defining what "test" component is
