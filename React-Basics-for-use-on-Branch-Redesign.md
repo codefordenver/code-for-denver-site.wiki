@@ -27,13 +27,13 @@ separate stuff into components
 
   return your component
 
-`render: function() {`
-    `return (`
-      `<div>`
-        `<h1>hi</h1>`
-      `</div>`
-      `);`
-    `}`
+    render: function() {
+        return (
+          <div>
+            <h1>hi</h1>
+          </div>`
+          );
+    }
 
 //think I'm missing something here...
 
