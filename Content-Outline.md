@@ -2,6 +2,8 @@
 
 Reflects current understanding of what's included under the top-level navigation headings
 
+![navigation diagram](https://drive.google.com/drive/folders/0B4ZZfxczQ-1hNnJKeVgtQUk5WGs)
+
 ## Who We Are
 _**Get Connected**_
 
@@ -13,11 +15,11 @@ _**Get Connected**_
 
 ## What We Do
 _**Get Curious**_
-- FAQ (but not called FAQ) 
-
-Team - list the organizers?
-
-Learning Resources
+- [FAQ](https://github.com/codefordenver/org) 
+- Our Process
+- Projects we've worked on
+-Team - list the organizers?
+-Learning Resources
 
 
 
@@ -44,8 +46,7 @@ Learning Resources
 > I'm coming from work; will there be food?
 
 
-#### Content Resources
-- FAQ - https://github.com/codefordenver/org
+
 
 #### Other thoughts
 Something high level about our Agile process (photo of standups?), pomodoros during worktime, collaborating remotely with Flowdock, managing tasks on Waffle. Working agreements, illustrated.
@@ -54,14 +55,20 @@ maybe video about our process
 
 ## Want to Help?
 _**Get Ready**_
-https://github.com/codefordenver/org/blob/master/CONTRIBUTING.md
+[Contributing](https://github.com/codefordenver/org/blob/master/CONTRIBUTING.md)
 
-Button: "Tell Us About Your Skills and Interests" - link to Skills Form
+Button: "Tell Us About Your Skills and Interests" - link to Skills Form 
 
 ## Pitch a Project
 all the partner stuff
+[Notes on what kinds of stuff we consider](https://docs.google.com/document/d/1fThwrddTBDyYinoJSZ7ouk-9Pvwyx9imfVc2t19CzaQ/)
+[Drawing on the kinds of stuff we consider and pitch guidelines](https://docs.google.com/drawings/d/1k5xG6qdqwC0XFu2U5T2DhJtyXk13lh1hdsiIMUFVNNg/) 
+[Waffle board with project stages](https://waffle.io/codefordenver/projects) - high-level overview of this process needs to be explained 
+Link to [Prospective Partner Interest Form] (https://docs.google.com/forms/d/1OJM4j7vDuaJhNAsgmMvggJ5CBIqlZghdx2wY1fvp7L0/)
+(Project Types)[https://docs.google.com/document/d/1vdVOLMUURX4Gj5_UCxZdz8iQ5FIHATVlDYn_ag2NBGg/]
+(Process Diagram)[https://docs.google.com/drawings/d/1p4kWZshhMncaZPhALc4wnhA8w1PRjoHuVTADU-_oER4]
 
 ## Blog
 
 ## Support us
-donate 
+donate, like Code for Boston has
