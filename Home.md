@@ -1,8 +1,6 @@
-## Overview
-
 Code for Denver aims to meaningfully involve people in civic tech and create positive social impact through community partnerships. The website helps us communicate our mission and how to get involved in our work. 
 
-#### Creative brief
+### Creative brief
 
 ##### Spark interest of potential volunteers and partners
     - speak to their motivations, barriers to participation, and questions
@@ -18,7 +16,7 @@ Code for Denver aims to meaningfully involve people in civic tech and create pos
    - clearly post meeting information
    - provide information about our processes
 
-## Design Principles
+### Design Principles
  - **The website is conversational.** 
    - It uses questions. 
    - It aims to set up a dialogue. 
